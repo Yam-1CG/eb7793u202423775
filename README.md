@@ -1,7 +1,7 @@
 
 # ColdChain Storage Platform
 
-## Technologies
+## Dependencies
 
 - Java
 - Spring Boot
@@ -17,7 +17,7 @@
 
 ## Database
 
-- Database engine: MySQL
+- Database: MySQL
 
 ## API Endpoints
 
